@@ -3,6 +3,7 @@
 $ cd docs
 $ make html
 ```
+Will create the file *docs/build/html/index.html* and all static resources.
 
 # 2. Show docs in browser
 ```shell
