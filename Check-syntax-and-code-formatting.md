@@ -6,9 +6,12 @@ $ flake8 tests/
 
 # black (code formatting according to PEP8 and self-defined style conventions)
 ```shell
-$ black <package>/
-$ black tests/
+$ black --check <package>/
+$ black --check tests/
 ```
+**NOTE**: Running `black` without `-c` will change the files inplace.
+
+More on `black`: https://pypi.org/project/black/
 
 # Sort imports
 ```shell
