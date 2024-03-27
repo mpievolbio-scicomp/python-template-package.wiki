@@ -39,6 +39,6 @@ Activate "Use your github pages website"
 ![image](https://github.com/mpievolbio-scicomp/python-template-package/assets/15476807/2dd5b3bd-e82c-4d81-ad7c-595055b7e447)
 
 
-Now, when making a release (see [Make-a-release](Make a release)), the documentation website will appear as a separate stand-alone website. To get to it, follow the link listed in the "About" section in the top right corner of your repo page. 
+Now, when making a release (see [Make a release](Make-a-release)), the documentation website will appear as a separate stand-alone website. To get to it, follow the link listed in the "About" section in the top right corner of your repo page. 
 
 
